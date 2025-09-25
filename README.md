@@ -17,4 +17,4 @@ void PostRender(UGameViewportClient* vp, UCanvas* Canvas) {
 ```
 Preview:
 
-<img width="302" height="400" alt="image" src="https://github.com/user-attachments/assets/90bc222f-b844-4738-b577-9cc55bfd7891" />
+<img width="302" height="400" alt="image" src="https://github.com/tttvxs/ue4-UCanvas-gui/blob/main/prev.png" />
